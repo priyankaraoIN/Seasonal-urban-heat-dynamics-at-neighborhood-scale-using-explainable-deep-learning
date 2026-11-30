@@ -1,6 +1,3 @@
-# Seasonal-urban-heat-dynamics-at-neighborhood-scale-using-explainable-deep-learning
-climate-resilient, digital twin-ready green planning
-
 # Decoding Seasonal Urban Heat Dynamics at Neighborhood-Scale Using Explainable Deep Learning
 
 [![Journal](https://img.shields.io/badge/Science%20of%20The%20Total%20Environment-Vol.%201047%20(2026)-blue)](https://doi.org/10.1016/j.scitotenv.2026.181973)
@@ -10,6 +7,7 @@ climate-resilient, digital twin-ready green planning
 Code and geospatial workflows supporting microscale (**200 × 200 m**) seasonal Land Surface Temperature (LST) clustering and **explainable Convolutional Neural Network (CNN)** modeling for climate-resilient, digital twin-ready urban green planning in Bologna, Italy.
 
 ---
+<img width="3139" height="1440" alt="image" src="https://github.com/user-attachments/assets/1b18dfcf-ad85-49b0-b76e-fd0cece7d3ce" />
 
 ## Paper Citation
 
