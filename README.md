@@ -22,7 +22,7 @@ If you use this repository or methodology in your research, please cite:
 Understanding intra-annual urban thermal dynamics at neighborhood resolution is essential for targeted green infrastructure planning under intensifying heat stress. This repository implements a twofold, interpretable GeoAI workflow:
 
 1. **Unsupervised Seasonal Thermal Clustering:** Applies **k-means clustering** on downscaled, grid-aggregated seasonal LST to delineate thermally distinct neighborhood regimes across seasons.
-2. **Explainable Deep Learning & Benchmarking:** Trains a **Convolutional Neural Network (CNN)**—benchmarked against **Support Vector Machine (SVM)**, **Random Forest (RF)**, and **XGBoost** using paired statistical significance tests—and applies **permutation-based feature importance** to quantify how morphological and socioeconomic factors drive seasonal LST.
+2. **Explainable Deep Learning & Benchmarking:** Trains a **Convolutional Neural Network (CNN)** benchmarked against **Support Vector Machine (SVM)**, **Random Forest (RF)**, and **XGBoost** using paired statistical significance tests and applies **permutation-based feature importance** to quantify how morphological and socioeconomic factors drive seasonal LST.
 
 ---
 
